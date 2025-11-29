@@ -1,0 +1,12 @@
+pydantic
+crewai
+crewai-tools
+langchain-openai
+langchain
+python-dotenv
+sqlalchemy
+pandas
+streamlit
+uuid
+psycopg2
+pyodbc
